@@ -27,7 +27,7 @@ and technology-driven solutions.
 <h2 align="center">🌐 Connect With Me</h2>
 
 <p align="center">
-  <a href="https://github.com/emmy-deep">
+  <a href="https://github.com/emmy-egan">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/">
@@ -86,11 +86,11 @@ and modern technologies.
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=emmy-deep&show_icons=true&theme=tokyonight" />
+<img src="https://github-readme-stats.vercel.app/api?username=emmy-egan&show_icons=true&theme=tokyonight" />
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=emmy-deep&theme=tokyonight" />
+<img src="https://streak-stats.demolab.com?user=emmy-egan&theme=tokyonight" />
 </p>
 
 ---
@@ -98,7 +98,7 @@ and modern technologies.
 ## 🌐 Connect With Me
 
 - LinkedIn: (https://www.linkedin.com/in/emanual-chauhan-528390290?utm_source=share_via&utm_content=profile&utm_medium=member_android)
-- GitHub: https://github.com/emmy-deep
+- GitHub: https://github.com/emmy-egan
 - Instagram: https://www.instagram.com/its_emmy.143?hvrq=MXhyc296cGh1MmRyaQ==
 - mail: emmanuelchauhan92@gmail.com
 
